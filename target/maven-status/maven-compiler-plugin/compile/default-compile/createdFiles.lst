@@ -1,0 +1,10 @@
+com\example\services\IssueService.class
+com\example\models\Issue.class
+com\example\exceptions\InvalidSeverityException.class
+com\example\dao\BugDAO.class
+com\example\models\Bug.class
+com\example\App.class
+com\example\exceptions\EmptyTitleException.class
+com\example\models\Task.class
+com\example\util\DBUtil.class
+com\example\models\User.class
